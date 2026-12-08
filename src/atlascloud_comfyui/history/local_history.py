@@ -227,6 +227,8 @@ class LocalHistoryRecorder:
         tracking_params: Optional[Dict[str, str]] = None,
         base_url: Optional[str] = None,
     ) -> None:
+        if not self.enabled:
+            return
         doc = {
             "history_version": 1,
             "run_id": str(uuid.uuid4()),
