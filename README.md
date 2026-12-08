@@ -317,6 +317,7 @@ This node pack focuses on **image / video / edit** — see the full **[node cata
 | AtlasCloud HappyHorse 1.1 Image-to-Video | alibaba/happyhorse-1.1/image-to-video |
 | AtlasCloud HappyHorse 1.0 Reference-to-Video | alibaba/happyhorse-1.0/reference-to-video |
 | AtlasCloud HappyHorse 1.1 Reference-to-Video | alibaba/happyhorse-1.1/reference-to-video |
+| AtlasCloud HappyWan Reference-to-Video | alibaba/happywan/reference-to-video |
 | AtlasCloud WAN2.7 Reference-to-Video | alibaba/wan-2.7/reference-to-video |
 | AtlasCloud WAN3.0 Text-to-Video | alibaba/wan-3.0/text-to-video |
 | AtlasCloud WAN3.0 Image-to-Video | alibaba/wan-3.0/image-to-video |
