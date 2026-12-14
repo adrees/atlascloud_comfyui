@@ -408,6 +408,7 @@ from atlascloud_comfyui.nodes.video.alibaba_happyhorse_1_1_t2v import AtlasHappy
 from atlascloud_comfyui.nodes.video.alibaba_happyhorse_1_1_i2v import AtlasHappyHorse11ImageToVideo
 from atlascloud_comfyui.nodes.video.alibaba_happyhorse_1_1_r2v import AtlasHappyHorse11ReferenceToVideo
 from atlascloud_comfyui.nodes.video.alibaba_happywan_r2v import AtlasHappyWanReferenceToVideo
+from atlascloud_comfyui.nodes.video.sand_ai_magi_2_r2v import AtlasMagi2ReferenceToVideo
 from atlascloud_comfyui.nodes.video.google_veo31_lite_t2v import AtlasVeo31LiteTextToVideo
 from atlascloud_comfyui.nodes.video.google_veo31_lite_i2v import AtlasVeo31LiteImageToVideo
 from atlascloud_comfyui.nodes.video.google_veo31_lite_start_end_frame_t2v import AtlasVeo31LiteStartEndFrameToVideo
@@ -597,6 +598,7 @@ NODE_CLASS_MAPPINGS: Dict[str, Type[Any]] = {
     "AtlasCloud HappyHorse 1.1 Image-to-Video": AtlasHappyHorse11ImageToVideo,
     "AtlasCloud HappyHorse 1.1 Reference-to-Video": AtlasHappyHorse11ReferenceToVideo,
     "AtlasCloud HappyWan Reference-to-Video": AtlasHappyWanReferenceToVideo,
+    "AtlasCloud MAGI-2 Reference-to-Video": AtlasMagi2ReferenceToVideo,
     "AtlasCloud VEO3.1 Lite Text-to-Video": AtlasVeo31LiteTextToVideo,
     "AtlasCloud VEO3.1 Lite Image-to-Video": AtlasVeo31LiteImageToVideo,
     "AtlasCloud VEO3.1 Lite Start-End Frame-to-Video": AtlasVeo31LiteStartEndFrameToVideo,
@@ -1031,6 +1033,7 @@ NODE_DISPLAY_NAME_MAPPINGS: Dict[str, str] = {
     "AtlasCloud HappyHorse 1.1 Image-to-Video": "AtlasCloud HappyHorse 1.1 Image-to-Video",
     "AtlasCloud HappyHorse 1.1 Reference-to-Video": "AtlasCloud HappyHorse 1.1 Reference-to-Video",
     "AtlasCloud HappyWan Reference-to-Video": "AtlasCloud HappyWan Reference-to-Video",
+    "AtlasCloud MAGI-2 Reference-to-Video": "AtlasCloud MAGI-2 Reference-to-Video",
     "AtlasCloud VEO3.1 Lite Text-to-Video": "AtlasCloud VEO3.1 Lite Text-to-Video",
     "AtlasCloud VEO3.1 Lite Image-to-Video": "AtlasCloud VEO3.1 Lite Image-to-Video",
     "AtlasCloud VEO3.1 Lite Start-End Frame-to-Video": "AtlasCloud VEO3.1 Lite Start-End Frame-to-Video",
