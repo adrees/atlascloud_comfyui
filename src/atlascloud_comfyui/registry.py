@@ -376,6 +376,8 @@ from atlascloud_comfyui.nodes.video.bytedance_seedance_2_5_t2v import AtlasSeeda
 from atlascloud_comfyui.nodes.video.bytedance_seedance_2_5_i2v import AtlasSeedance25ImageToVideo
 from atlascloud_comfyui.nodes.video.bytedance_seedance_2_5_r2v import AtlasSeedance25ReferenceToVideo
 from atlascloud_comfyui.nodes.video.bytedance_seedance_2_5_flash_r2v import AtlasSeedance25FlashReferenceToVideo
+from atlascloud_comfyui.nodes.video.bytedance_seedance_2_6_r2v import AtlasSeedance26ReferenceToVideo
+from atlascloud_comfyui.nodes.video.bytedance_seedance_2_6_flash_r2v import AtlasSeedance26FlashReferenceToVideo
 from atlascloud_comfyui.nodes.video.bytedance_avatar_omni_human_v15 import AtlasAvatarOmniHumanV15
 from atlascloud_comfyui.nodes.image.atlascloud_image_upscaler import AtlasImageUpscaler
 from atlascloud_comfyui.nodes.image.atlascloud_face_swap_image import AtlasFaceSwapImage
@@ -568,6 +570,8 @@ NODE_CLASS_MAPPINGS: Dict[str, Type[Any]] = {
     "AtlasCloud Seedance 2.5 Image-to-Video": AtlasSeedance25ImageToVideo,
     "AtlasCloud Seedance 2.5 Reference-to-Video": AtlasSeedance25ReferenceToVideo,
     "AtlasCloud Seedance 2.5 Flash Reference-to-Video": AtlasSeedance25FlashReferenceToVideo,
+    "AtlasCloud Seedance 2.6 Reference-to-Video": AtlasSeedance26ReferenceToVideo,
+    "AtlasCloud Seedance 2.6 Flash Reference-to-Video": AtlasSeedance26FlashReferenceToVideo,
     "AtlasCloud Avatar Omni Human 1.5": AtlasAvatarOmniHumanV15,
     "AtlasCloud Image Upscaler": AtlasImageUpscaler,
     "AtlasCloud Face Swap (Image)": AtlasFaceSwapImage,
@@ -1016,6 +1020,8 @@ NODE_DISPLAY_NAME_MAPPINGS: Dict[str, str] = {
     "AtlasCloud Seedance 2.5 Image-to-Video": "AtlasCloud Seedance 2.5 Image-to-Video",
     "AtlasCloud Seedance 2.5 Reference-to-Video": "AtlasCloud Seedance 2.5 Reference-to-Video",
     "AtlasCloud Seedance 2.5 Flash Reference-to-Video": "AtlasCloud Seedance 2.5 Flash Reference-to-Video",
+    "AtlasCloud Seedance 2.6 Reference-to-Video": "AtlasCloud Seedance 2.6 Reference-to-Video",
+    "AtlasCloud Seedance 2.6 Flash Reference-to-Video": "AtlasCloud Seedance 2.6 Flash Reference-to-Video",
     "AtlasCloud Avatar Omni Human 1.5": "AtlasCloud Avatar Omni Human 1.5",
     "AtlasCloud Image Upscaler": "AtlasCloud Image Upscaler",
     "AtlasCloud Face Swap (Image)": "AtlasCloud Face Swap (Image)",
