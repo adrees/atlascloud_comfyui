@@ -335,6 +335,8 @@ This node pack focuses on **image / video / edit** — see the full **[node cata
 | AtlasCloud Kling Video O3 Pro Image-to-Video | kwaivgi/kling-video-o3-pro/image-to-video |
 | AtlasCloud Kling Video O3 Std Image-to-Video | kwaivgi/kling-video-o3-std/image-to-video |
 | AtlasCloud Kling Video O3 Pro Reference-to-Video | kwaivgi/kling-video-o3-pro/reference-to-video |
+| AtlasCloud Kling 4.0 Reference-to-Video | kwaivgi/kling-v4.0/reference-to-video |
+| AtlasCloud Kling 4.0 Flash Reference-to-Video | kwaivgi/kling-v4.0-flash/reference-to-video |
 | AtlasCloud Kling Video O3 Std Reference-to-Video | kwaivgi/kling-video-o3-std/reference-to-video |
 | AtlasCloud Luma Ray 2 Image-to-Video | luma/ray-2-i2v |
 | AtlasCloud Pika V2.1 Image-to-Video | pika/v2.1-i2v |
